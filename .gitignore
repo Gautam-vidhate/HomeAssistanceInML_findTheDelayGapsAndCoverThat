@@ -1,0 +1,26 @@
+# R specific
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
